@@ -1,0 +1,16 @@
+git -v
+git 설치
+Standalone Installer
+Git for Windows/x64 Setup.
+
+git config --global user.name "한종훈"
+git config --global user.email "tomatoscent@gmail.com"
+
+git -v
+C:\Users\Jonghoon\Desktop>cd 보수교육실습
+C:\Users\Jonghoon\Desktop\보수교육실습>git clone https://github.com/pro9dan/study-jeju-2026
+
+
+git init
+git add .
+git commit -m "test"
